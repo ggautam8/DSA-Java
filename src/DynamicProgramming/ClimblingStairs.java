@@ -6,6 +6,7 @@ class Solution1{
         int prev = 1;
         int next = 0;
 
+
         for(int i = 1; i < n; i++){
             next = curr + prev;
             prev = curr;
